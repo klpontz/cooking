@@ -1,0 +1,135 @@
+<!--
+  recipe: Cold-Ferment Pizza Dough
+  date: 2026-11-29
+  serves: 4
+  cuisine: italian
+  type: pizza, bread, weekend
+  course: bases
+  main-ingredient: bread flour
+  tags: italian, pizza, bread, weekend, bread flour
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="recipe-tags" content="italian, pizza, bread, weekend, bread flour">
+  <meta name="recipe-cuisine" content="italian">
+  <meta name="recipe-type" content="pizza, bread, weekend">
+  <meta name="recipe-main-ingredient" content="bread flour">
+  <meta name="recipe-course" content="bases">
+  <title>Cold-Ferment Pizza Dough</title>
+  <style>
+    /* Palette from kevinrocci.com/work (yellow-billed magpie).
+       c50–c950: one tinted scale on the hue of the wing blue (#1A5F92),
+       near-white to near-black. Every neutral comes from it. */
+    :root {
+      --c50: #F5FAFE; --c100: #EDF2F7; --c200: #DDE4EA; --c300: #C6CFD7;
+      --c400: #9FABB6; --c500: #768593; --c600: #576878; --c700: #404F5C;
+      --c800: #2B3741; --c900: #192229; --c950: #0E151B;
+      --accent: #1A5F92;  /* wing blue: links */
+      --spark: #F0AD1B;   /* eye ring: one mark on the title rule */
+    }
+    body { font-family: Georgia, serif; max-width: 680px; margin: 40px auto; padding: 0 20px; color: var(--c900); background: var(--c50); line-height: 1.7; }
+    h1 { font-size: 1.8rem; padding-bottom: 8px; margin-bottom: 0.3rem; background: linear-gradient(to right, var(--spark) 0 3rem, var(--c900) 3rem) left bottom / 100% 2px no-repeat; }
+    .meta { font-size: 0.85rem; color: var(--c600); margin-bottom: 2rem; }
+    h2 { font-size: 1.1rem; margin-top: 2rem; color: var(--c700); text-transform: uppercase; letter-spacing: 0.05em; }
+    h3 { font-size: 0.95rem; margin: 1.4rem 0 0.3rem; color: var(--c600); }
+    ul, ol { padding-left: 1.4rem; }
+    li { margin-bottom: 0.4rem; }
+    .note { border-left: 3px solid var(--c200); padding-left: 1rem; margin: 1.5rem 0; font-size: 0.95rem; color: var(--c700); }
+    a { color: var(--accent); }
+    nav { margin-top: 3rem; font-size: 0.85rem; }
+    nav a { color: var(--c600); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .recipe-table-wrap { overflow-x: auto; margin: 1rem 0 0; }
+    .recipe-table { border-collapse: collapse; border: 2px solid var(--c900); font-size: 0.85rem; line-height: 1.35; width: 100%; }
+    .recipe-table td { border: 1px solid var(--c300); padding: 6px; text-align: center; vertical-align: middle; }
+    .recipe-table td.ing { text-align: left; min-width: 7.5rem; }
+    .recipe-table td.ol { border-left-style: hidden; }
+    .recipe-table td.or { border-right-style: hidden; }
+    .recipe-table td.prep { text-align: left; }
+    .recipe-table td.t3 { background: var(--c200); }
+    .recipe-table td.setup { background: var(--c100); border-bottom: 2px solid var(--c900); }
+    .recipe-table tr.group > td { border-top: 2px solid var(--c900); }
+    /* print:start: paper layout. Screen view is unchanged. */
+    @page {
+      size: letter; margin: 0.6in 0.65in 0.7in;
+      @bottom-left { content: "kevinrocci.com/cooking"; font: 8pt Georgia, serif; color: var(--c600); }
+      @bottom-right { content: "page " counter(page) " of " counter(pages); font: 8pt Georgia, serif; color: var(--c600); }
+    }
+    @media print {
+      body { max-width: none; margin: 0; padding: 0; background: none; color: var(--c950); font-size: 10.5pt; line-height: 1.35; }
+      h1 { font-size: 18pt; margin: 0 0 0.2rem; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .meta { margin-bottom: 0.6rem; }
+      h2 { font-size: 10.5pt; margin: 1rem 0 0.35rem; break-after: avoid; }
+      h3 { font-size: 10pt; margin: 0.6rem 0 0.2rem; break-after: avoid; }
+      ul, ol { margin: 0.25rem 0; }
+      li { margin-bottom: 0.15rem; break-inside: avoid; }
+      body > ul:has(> li:nth-child(7)) { column-count: 2; column-gap: 2rem; }
+      .note { margin: 0.4rem 0; padding-left: 0.8rem; font-size: 9.5pt; }
+      .note p { margin: 0 0 0.4rem; break-inside: avoid; }
+      a { color: inherit; text-decoration: none; }
+      nav { display: none; }
+      .recipe-table-wrap { overflow: visible; break-inside: avoid; }
+      .recipe-table { font-size: 8pt; line-height: 1.2; }
+      .recipe-table td { padding: 2px 5px; }
+      .recipe-table td.t3, .recipe-table td.setup { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+    /* print:end */
+  </style>
+</head>
+<body>
+  <h1>Cold-Ferment Pizza Dough</h1>
+  <p class="meta">2026-11-29 &middot; Serves 4 &middot; Makes four 12-inch pies</p>
+
+  <h2>Ingredients</h2>
+  <ul>
+    <li>390 g bread flour (King Arthur)</li>
+    <li>210 g 00 flour (Caputo Chef's or Pizzeria)</li>
+    <li>6 g sugar (1½ tsp)</li>
+    <li>2.4 g instant yeast (¾ tsp)</li>
+    <li>385 g cool water, about 65°F</li>
+    <li>17 g fine sea salt (about 2¾ tsp)</li>
+    <li>12 g olive oil (about 1 Tbsp), plus more for the containers</li>
+    <li>Semolina or flour, for the peel</li>
+  </ul>
+
+  <h2>Method</h2>
+  <ol>
+    <li><strong>Mix (day 1, evening).</strong> Whisk the bread flour, 00 flour, sugar, and yeast in a large bowl. Add the water and mix until no dry flour remains. Cover and rest 20 minutes.</li>
+    <li>Add the salt and oil. Knead by hand, or with a stand mixer and dough hook on low, until the dough is smooth and springs back slowly when you press it, 6 to 8 minutes.</li>
+    <li>Divide into 4 pieces of about 250 g. Shape each into a tight ball. Put each ball in a lightly oiled quart deli container or zip-top bag. Refrigerate 3 to 4 days.</li>
+    <li><strong>Bake day.</strong> Take the dough out 2 to 3 hours before baking. It is ready when it looks puffy, feels near room temperature, and stretches without snapping back. If it looks flat, give it another hour.</li>
+    <li>Set the steel on a rack 6 to 8 inches below the broiler. Heat the oven to its maximum, usually 550°F, for 45 to 60 minutes.</li>
+    <li>Flour the dough ball well. Press it out from the center, leaving a 1-inch rim. Stretch it over your knuckles to 12 inches. Do not use a rolling pin. Lay it on a peel dusted with semolina and top it lightly.</li>
+    <li>Slide the pizza onto the steel and bake 4 minutes. Switch to broil and bake until the rim chars in spots, 1 to 2 minutes more. Reheat the steel for 5 minutes on bake between pies.</li>
+  </ol>
+
+  <h2>At a Glance</h2>
+  <div class="recipe-table-wrap">
+  <table class="recipe-table">
+    <tr><td class="ing or">390 g bread flour</td><td rowspan="4">whisk</td><td rowspan="5">mix, rest 20 min</td><td rowspan="7">knead 6–8 min</td><td rowspan="7">ball into 4, oiled containers, refrigerate 3–4 days</td><td class="t3" rowspan="8">rest 2–3 hr, stretch to 12 in, bake on steel at 550°F 4 min, broil 1–2 min</td></tr>
+    <tr><td class="ing or">210 g 00 flour</td></tr>
+    <tr><td class="ing or">6 g sugar</td></tr>
+    <tr><td class="ing or">2.4 g instant yeast</td></tr>
+    <tr><td class="ing or">385 g cool water</td><td class="blank ol or"></td></tr>
+    <tr><td class="ing or">17 g fine sea salt</td><td class="blank ol or" colspan="2"></td></tr>
+    <tr><td class="ing or">12 g olive oil</td><td class="blank ol or" colspan="2"></td></tr>
+    <tr><td class="ing or">semolina, to dust</td><td class="blank ol or" colspan="4"></td></tr>
+  </table>
+  </div>
+
+  <h2>Notes</h2>
+  <div class="note">
+    <p><strong>Baker's percentages:</strong> 65% bread flour and 35% 00, 64% water, 2.8% salt, 2% oil, 1% sugar, 0.4% instant yeast. Scale from these.</p>
+    <p>This is a Neapolitan-style dough adjusted for a home oven. A Neapolitan oven runs near 900°F. A home oven tops out around 550°F, so the dough needs help to brown. The bread flour browns and chews better at that heat than 00 alone. The small amounts of oil and sugar add color and tenderness. After days in the fridge, the yeast eats most of the sugar, so the crust does not taste sweet. The oil and bread flour give it a slight New York lean.</p>
+    <p>The 00 flour softens the crumb. The bread flour carries the structure through a long ferment. Dough slackens as it sits because enzymes break down gluten. A 65/35 blend holds up through 4 days, where more 00 would turn slack and hard to stretch. Caputo Pizzeria (blue) is made for 90-second bakes and browns slowly at home oven heat, which is another reason to keep it at 35%.</p>
+    <p>The yeast is set low for a 3- to 4-day cold ferment. The long, slow ferment builds flavor and makes a more open, blistered crust. Fridges vary. A very cold one, below 37°F, may leave the dough underproofed. The puffy check on bake day tells you, and more time on the counter fixes it.</p>
+    <p>Ball the dough on day 1. The balls relax in the fridge and need no reshaping on bake day, so you go straight from container to stretch. That keeps a weeknight pizza night to about 30 minutes of work.</p>
+    <p>The steel near the broiler does the work of a hot oven floor and dome. The steel stores heat and cooks the bottom fast. The broiler finish chars the rim and top. Heat the steel the full 45 to 60 minutes, since a steel that is not fully hot gives a pale, bready bottom.</p>
+  </div>
+
+  <nav><a href="../../">← All recipes</a></nav>
+</body>
+</html>
