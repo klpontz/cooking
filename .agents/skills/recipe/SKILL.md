@@ -34,13 +34,13 @@ The site is hosted on Bluehost. `./deploy.sh` uploads it over SFTP. Links must s
 
 4. Rebuild `index.html`. Never edit it by hand. The script reads every page's meta tags, groups the pages by course, and lists the 5 newest under Recent. It stops if a page has no valid `recipe-course`:
    ```bash
-   python3 .claude/skills/recipe/build_index.py
+   python3 .agents/skills/recipe/build_index.py
    ```
 
 5. Shade and check the table, then commit and deploy. Fix any table error before going on:
    ```bash
-   python3 .claude/skills/recipe/shade_table.py public/recipes/{filename}
-   python3 .claude/skills/recipe/check_table.py public/recipes/{filename}
+   python3 .agents/skills/recipe/shade_table.py public/recipes/{filename}
+   python3 .agents/skills/recipe/check_table.py public/recipes/{filename}
    git add public/recipes/{filename} index.html
    git commit -m "feat: add recipe {recipe_name}"
    git push
@@ -258,4 +258,4 @@ The At a Glance table shows the whole recipe as one grid, in the tabular style f
 
 **Colors:** never use hex greys in a page. Every neutral comes from the `--c50`…`--c950` scale in the template, links use `--accent`, and `--spark` appears only on the title rule.
 
-**Check:** run `python3 .claude/skills/recipe/check_table.py public/recipes/{filename}`. It fails when a row has a gap, cells overlap, a `rowspan` runs past the last row, or a row does not start with `td.ing`. Fix and rerun until it prints `OK`.
+**Check:** run `python3 .agents/skills/recipe/check_table.py public/recipes/{filename}`. It fails when a row has a gap, cells overlap, a `rowspan` runs past the last row, or a row does not start with `td.ing`. Fix and rerun until it prints `OK`.
