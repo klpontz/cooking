@@ -38,6 +38,9 @@
     ul, ol { padding-left: 1.4rem; }
     li { margin-bottom: 0.4rem; }
     .note { border-left: 3px solid var(--c200); padding-left: 1rem; margin: 1.5rem 0; font-size: 0.95rem; color: var(--c700); }
+    .keys { background: var(--c100); border-left: 3px solid var(--c900); padding: 0.4rem 1rem 0.5rem; margin: 1.5rem 0 0; }
+    .keys h2 { margin-top: 0.6rem; }
+    .keys ul { margin: 0.4rem 0 0.2rem; }
     a { color: var(--accent); }
     nav { margin-top: 3rem; font-size: 0.85rem; }
     nav a { color: var(--c600); text-decoration: none; }
@@ -69,6 +72,8 @@
       body > ul:has(> li:nth-child(7)) { column-count: 2; column-gap: 2rem; }
       .note { margin: 0.4rem 0; padding-left: 0.8rem; font-size: 9.5pt; }
       .note p { margin: 0 0 0.4rem; break-inside: avoid; }
+      .keys { padding: 0.2rem 0.8rem 0.3rem; margin: 0.4rem 0 0; break-inside: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .keys h2 { margin-top: 0.3rem; }
       a { color: inherit; text-decoration: none; }
       nav { display: none; }
       .recipe-table-wrap { overflow: visible; break-inside: avoid; }
@@ -82,6 +87,15 @@
 <body>
   <h1>Butter Pie Crust Dough</h1>
   <p class="meta">2006-10-08 &middot; Makes one 9-inch crust</p>
+  <div class="keys">
+    <h2>Before You Start</h2>
+    <ul>
+      <li><strong>Use one set of amounts</strong>, standard or tall pie. Do not mix them.</li>
+      <li><strong>Keep the butter cold and in pea-size pieces.</strong> Those pieces make the flaky layers.</li>
+      <li><strong>Add the water slowly.</strong> Too much water makes a tough crust that shrinks in the pan.</li>
+      <li><strong>Chill at least 1 hour</strong> before you roll.</li>
+    </ul>
+  </div>
 
   <h2>Ingredients</h2>
   <h3>Standard Crust</h3>

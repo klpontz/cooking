@@ -98,6 +98,9 @@ The site is hosted on Bluehost. `./deploy.sh` uploads it over SFTP. Links must s
     ul, ol { padding-left: 1.4rem; }
     li { margin-bottom: 0.4rem; }
     .note { border-left: 3px solid var(--c200); padding-left: 1rem; margin: 1.5rem 0; font-size: 0.95rem; color: var(--c700); }
+    .keys { background: var(--c100); border-left: 3px solid var(--c900); padding: 0.4rem 1rem 0.5rem; margin: 1.5rem 0 0; }
+    .keys h2 { margin-top: 0.6rem; }
+    .keys ul { margin: 0.4rem 0 0.2rem; }
     a { color: var(--accent); }
     nav { margin-top: 3rem; font-size: 0.85rem; }
     nav a { color: var(--c600); text-decoration: none; }
@@ -129,6 +132,8 @@ The site is hosted on Bluehost. `./deploy.sh` uploads it over SFTP. Links must s
       body > ul:has(> li:nth-child(7)) { column-count: 2; column-gap: 2rem; }
       .note { margin: 0.4rem 0; padding-left: 0.8rem; font-size: 9.5pt; }
       .note p { margin: 0 0 0.4rem; break-inside: avoid; }
+      .keys { padding: 0.2rem 0.8rem 0.3rem; margin: 0.4rem 0 0; break-inside: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .keys h2 { margin-top: 0.3rem; }
       a { color: inherit; text-decoration: none; }
       nav { display: none; }
       .recipe-table-wrap { overflow: visible; break-inside: avoid; }
@@ -142,6 +147,13 @@ The site is hosted on Bluehost. `./deploy.sh` uploads it over SFTP. Links must s
 <body>
   <h1>{recipe_name}</h1>
   <p class="meta">{date} &middot; Serves {serves}</p>
+
+  <div class="keys">
+    <h2>Before You Start</h2>
+    <ul>
+      {keys_as_li_items}
+    </ul>
+  </div>
 
   <h2>Ingredients</h2>
   <ul>
@@ -195,13 +207,24 @@ The site is hosted on Bluehost. `./deploy.sh` uploads it over SFTP. Links must s
   - In the Method, start the first step of each part with the group's name in bold: `<strong>Dressing.</strong>`.
   - In the At a Glance table, each ingredient group is a table group (`<tr class="group">`), in the same order as the list.
 - `{method_as_li_items}`: each step on its own `<li>` line
-- `{technique_notes}`: the "why it works" reasoning as prose, not a restatement of steps
+- `{keys_as_li_items}`: the **Before You Start** box. Every recipe gets one. See **Before You Start** below.
+- `{technique_notes}`: the "why it works" reasoning as prose, not a restatement of steps. Notes also hold the source and tribute, do-ahead plans, variations and swaps, and how it went when we made it.
 - If serves is unknown, omit `&middot; Serves {serves}` from the `.meta` line
 - No confirmation step — generate, write, commit, push, deploy, post URL
 - `{table_rows}`: the `<tr>` rows of the At a Glance table. See the next section.
 - Keep the print block (`print:start` to `print:end`) in the template as it is. It lays the page out for paper: white background, two-column ingredients, no steps or tables split across pages, and a footer with page numbers.
 
-## At a Glance Table
+## Before You Start
+
+The box at the top lists what a cook must know before starting, or the recipe can fail. Ask: if someone skims this and misses it, does the dish fail or the plan fall apart? If yes, it goes here. If it is only interesting, it goes in Notes.
+
+- **What qualifies:** a critical step (cook the custard until it bubbles), lead time (soak overnight, start 3 days ahead), required gear (a 12-inch cast-iron skillet, a scale), a temperature or doneness target (pull at 140°F), or a common failure to avoid (scrape the pot or get a burn warning).
+- **Size:** 2 to 4 bullets. Never more than 4. Use 1 only for a very simple recipe.
+- **Form:** each bullet opens with the action in `<strong>`, as a short imperative sentence. At most one short sentence after it says why. Write it as `<li><strong>Cook the custard until it bubbles.</strong> If it never boils, it will not set.</li>`.
+- **Order:** most critical first. Lead time goes first when it decides whether you can start today.
+- The full reasoning stays in Notes. The box says what to do. Notes explain why.
+- Do not repeat ingredient amounts or restate the Method step by step.
+
 
 The At a Glance table shows the whole recipe as one grid, in the tabular style from Cooking for Engineers. Ingredients run down the left. Steps run left to right. Merged cells show where ingredients come together. It goes after Method and before Notes. The Ingredients list and Method stay as they are.
 

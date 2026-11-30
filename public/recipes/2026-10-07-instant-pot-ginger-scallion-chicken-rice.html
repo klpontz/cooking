@@ -37,6 +37,9 @@
     ul, ol { padding-left: 1.4rem; }
     li { margin-bottom: 0.4rem; }
     .note { border-left: 3px solid var(--c200); padding-left: 1rem; margin: 1.5rem 0; font-size: 0.95rem; color: var(--c700); }
+    .keys { background: var(--c100); border-left: 3px solid var(--c900); padding: 0.4rem 1rem 0.5rem; margin: 1.5rem 0 0; }
+    .keys h2 { margin-top: 0.6rem; }
+    .keys ul { margin: 0.4rem 0 0.2rem; }
     a { color: var(--accent); }
     nav { margin-top: 3rem; font-size: 0.85rem; }
     nav a { color: var(--c600); text-decoration: none; }
@@ -68,6 +71,8 @@
       body > ul:has(> li:nth-child(7)) { column-count: 2; column-gap: 2rem; }
       .note { margin: 0.4rem 0; padding-left: 0.8rem; font-size: 9.5pt; }
       .note p { margin: 0 0 0.4rem; break-inside: avoid; }
+      .keys { padding: 0.2rem 0.8rem 0.3rem; margin: 0.4rem 0 0; break-inside: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .keys h2 { margin-top: 0.3rem; }
       a { color: inherit; text-decoration: none; }
       nav { display: none; }
       .recipe-table-wrap { overflow: visible; break-inside: avoid; }
@@ -81,6 +86,15 @@
 <body>
   <h1>Instant Pot Ginger-Scallion Chicken Rice</h1>
   <p class="meta">2026-10-07 &middot; Serves 3</p>
+  <div class="keys">
+    <h2>Before You Start</h2>
+    <ul>
+      <li><strong>Rinse the rice and keep the stock 1:1 with it.</strong> Less liquid scorched the bottom before.</li>
+      <li><strong>Scrape the pot clean after Sauté</strong>, or you get a burn warning.</li>
+      <li><strong>Keep the marinade on top of the chicken</strong>, not in the liquid. Soy scorches on the bottom.</li>
+      <li><strong>Cook 4 minutes on High with a 10-minute natural release.</strong> Longer overcooks the chicken.</li>
+    </ul>
+  </div>
 
   <h2>Ingredients</h2>
   <ul>
