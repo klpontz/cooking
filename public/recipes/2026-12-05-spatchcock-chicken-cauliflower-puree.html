@@ -1,0 +1,184 @@
+<!--
+  recipe: Spatchcock Chicken with Bright Cauliflower Puree
+  date: 2026-12-05
+  serves: 4
+  cuisine: other
+  type: weekend
+  course: mains
+  main-ingredient: chicken
+  tags: other, weekend, chicken
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="recipe-tags" content="other, weekend, chicken">
+  <meta name="recipe-cuisine" content="other">
+  <meta name="recipe-type" content="weekend">
+  <meta name="recipe-main-ingredient" content="chicken">
+  <meta name="recipe-course" content="mains">
+  <title>Spatchcock Chicken with Bright Cauliflower Puree</title>
+  <style>
+    /* Palette from kevinrocci.com/work (yellow-billed magpie).
+       c50–c950: one tinted scale on the hue of the wing blue (#1A5F92),
+       near-white to near-black. Every neutral comes from it. */
+    :root {
+      --c50: #F5FAFE; --c100: #EDF2F7; --c200: #DDE4EA; --c300: #C6CFD7;
+      --c400: #9FABB6; --c500: #768593; --c600: #576878; --c700: #404F5C;
+      --c800: #2B3741; --c900: #192229; --c950: #0E151B;
+      --accent: #1A5F92;  /* wing blue: links */
+      --spark: #F0AD1B;   /* eye ring: one mark on the title rule */
+    }
+    body { font-family: Georgia, serif; max-width: 680px; margin: 40px auto; padding: 0 20px; color: var(--c900); background: var(--c50); line-height: 1.7; }
+    h1 { font-size: 1.8rem; padding-bottom: 8px; margin-bottom: 0.3rem; background: linear-gradient(to right, var(--spark) 0 3rem, var(--c900) 3rem) left bottom / 100% 2px no-repeat; }
+    .meta { font-size: 0.85rem; color: var(--c600); margin-bottom: 2rem; }
+    h2 { font-size: 1.1rem; margin-top: 2rem; color: var(--c700); text-transform: uppercase; letter-spacing: 0.05em; }
+    h3 { font-size: 0.95rem; margin: 1.4rem 0 0.3rem; color: var(--c600); }
+    ul, ol { padding-left: 1.4rem; }
+    li { margin-bottom: 0.4rem; }
+    .note { border-left: 3px solid var(--c200); padding-left: 1rem; margin: 1.5rem 0; font-size: 0.95rem; color: var(--c700); }
+    .keys { background: var(--c100); border-left: 3px solid var(--c900); padding: 0.4rem 1rem 0.5rem; margin: 1.5rem 0 0; }
+    .keys h2 { margin-top: 0.6rem; }
+    .keys p { margin: 0.5rem 0 0; }
+    .keys ul { margin: 0.4rem 0 0.2rem; }
+    a { color: var(--accent); }
+    nav { margin-top: 3rem; font-size: 0.85rem; }
+    nav a { color: var(--c600); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .recipe-table-wrap { overflow-x: auto; margin: 1rem 0 0; }
+    .recipe-table { border-collapse: collapse; border: 2px solid var(--c900); font-size: 0.85rem; line-height: 1.35; width: 100%; }
+    .recipe-table td { border: 1px solid var(--c300); padding: 6px; text-align: center; vertical-align: middle; }
+    .recipe-table td.ing { text-align: left; min-width: 7.5rem; }
+    .recipe-table td.ol { border-left-style: hidden; }
+    .recipe-table td.or { border-right-style: hidden; }
+    .recipe-table td.prep { text-align: left; }
+    .recipe-table td.t3 { background: var(--c200); }
+    .recipe-table td.setup { background: var(--c100); border-bottom: 2px solid var(--c900); }
+    .recipe-table tr.group > td { border-top: 2px solid var(--c900); }
+    /* print:start: paper layout. Screen view is unchanged. */
+    @page {
+      size: letter; margin: 0.6in 0.65in 0.7in;
+      @bottom-left { content: "kevinrocci.com/cooking"; font: 8pt Georgia, serif; color: var(--c600); }
+      @bottom-right { content: "page " counter(page) " of " counter(pages); font: 8pt Georgia, serif; color: var(--c600); }
+    }
+    @media print {
+      body { max-width: none; margin: 0; padding: 0; background: none; color: var(--c950); font-size: 10.5pt; line-height: 1.35; }
+      h1 { font-size: 18pt; margin: 0 0 0.2rem; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .meta { margin-bottom: 0.6rem; }
+      h2 { font-size: 10.5pt; margin: 1rem 0 0.35rem; break-after: avoid; }
+      h3 { font-size: 10pt; margin: 0.6rem 0 0.2rem; break-after: avoid; }
+      ul, ol { margin: 0.25rem 0; }
+      li { margin-bottom: 0.15rem; break-inside: avoid; }
+      body > ul:has(> li:nth-child(7)) { column-count: 2; column-gap: 2rem; }
+      .note { margin: 0.4rem 0; padding-left: 0.8rem; font-size: 9.5pt; }
+      .note p { margin: 0 0 0.4rem; break-inside: avoid; }
+      .keys { padding: 0.2rem 0.8rem 0.3rem; margin: 0.4rem 0 0; break-inside: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .keys h2 { margin-top: 0.3rem; }
+      a { color: inherit; text-decoration: none; }
+      nav { display: none; }
+      .recipe-table-wrap { overflow: visible; break-inside: avoid; }
+      .recipe-table { font-size: 8pt; line-height: 1.2; }
+      .recipe-table td { padding: 2px 5px; }
+      .recipe-table td.t3, .recipe-table td.setup { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+    /* print:end */
+  </style>
+</head>
+<body>
+  <h1>Spatchcock Chicken with Bright Cauliflower Puree</h1>
+  <p class="meta">2026-12-05 &middot; Serves 4</p>
+
+  <div class="keys">
+    <h2>Before You Start</h2>
+    <p>A day under salt seasons the bird all the way through and dries the skin so it crisps. Spatchcocking lets the thighs and breast finish together, and the cauliflower steams in the drippings underneath, then gets blended sharp with lemon to cut the richness.</p>
+    <ul>
+      <li><strong>Start a day ahead.</strong> The salted bird rests uncovered in the fridge for 24 hours.</li>
+      <li><strong>Pull the chicken when the breast reads 150°F and the thighs at least 175°F.</strong> Use a thermometer.</li>
+      <li><strong>Keep liquid in the pan.</strong> Check halfway and add stock if it is close to scorching.</li>
+      <li><strong>Spoon off the fat before you blend.</strong> Too much fat makes the puree heavy.</li>
+    </ul>
+  </div>
+
+  <h2>Ingredients</h2>
+  <h3>Chicken</h3>
+  <ul>
+    <li>1 whole chicken, about 4 lb</li>
+    <li>1 Tbsp fresh thyme leaves, chopped</li>
+    <li>1 tsp fresh rosemary, chopped</li>
+    <li>4 tsp Diamond Crystal kosher salt (or 2 tsp Morton), about 1 tsp Diamond Crystal per lb</li>
+    <li>1¼ tsp baking powder (optional, for crisper skin)</li>
+    <li>1 tsp freshly ground black pepper</li>
+    <li>1 Tbsp olive oil</li>
+  </ul>
+  <h3>Cauliflower Puree</h3>
+  <ul>
+    <li>Backbone from the chicken</li>
+    <li>4 cups water</li>
+    <li>1 head cauliflower, about 2 lb</li>
+    <li>1 head garlic</li>
+    <li>2 Tbsp olive oil</li>
+    <li>½ tsp Diamond Crystal kosher salt, plus more to taste</li>
+    <li>Zest of 1 lemon and 2 to 3 Tbsp juice</li>
+    <li>1 tsp white wine vinegar</li>
+    <li>2 Tbsp grated Parmesan (optional)</li>
+    <li>1 Tbsp capers, chopped</li>
+    <li>2 Tbsp parsley, chopped</li>
+    <li>Pinch of chile flakes</li>
+    <li>Good olive oil, to finish</li>
+  </ul>
+
+  <h2>Method</h2>
+  <ol>
+    <li><strong>Chicken (day before).</strong> Set the chicken breast side down. Cut along both sides of the backbone with poultry shears and lift it out. Save it. Flip the bird and press hard on the breastbone until it cracks and the chicken lies flat. Tuck the wing tips behind the breast. Pat it dry.</li>
+    <li>Loosen the skin over the breast and thighs with your fingers. Work the thyme and rosemary under the skin. Mix the salt, baking powder, and pepper and season the bird all over. Set it skin side up on a rack over a sheet pan. Refrigerate uncovered for 24 hours.</li>
+    <li><strong>Cauliflower puree.</strong> Make the stock the same day. Put the backbone and water in a small pot, bring to a simmer, and cook 30 to 40 minutes. Strain and refrigerate. You need about 1 cup.</li>
+    <li>On cook day, heat the oven to 450°F with a rack in the middle. Cut the cauliflower into 1½-inch florets and slice the core thin. Cut the top off the garlic head. Toss the cauliflower and garlic with the 2 Tbsp olive oil and ½ tsp salt on a rimmed sheet pan. Pour ½ cup of the stock into the pan.</li>
+    <li>Rub the chicken skin with the 1 Tbsp olive oil. Do not rinse off the salt. Lay the chicken skin side up on the cauliflower. Roast until the breast reads 150°F and the thighs at least 175°F, 40 to 50 minutes. Check the pan halfway and add a splash of stock if the liquid is almost gone.</li>
+    <li>Move the chicken to a board and rest 10 minutes.</li>
+    <li>Tilt the pan and spoon off as much fat as you can. Keep the dark juices. Squeeze the garlic out of its skins into a blender. Add the cauliflower, ¼ cup of the pan juices, the lemon zest and juice, the vinegar, and the Parmesan if using. Blend, adding stock a splash at a time, until smooth and spoonable. Salt to taste. It should taste almost too sharp on its own.</li>
+    <li>Carve the chicken. Spoon the puree onto plates and set the chicken on it. Top the puree with the capers, parsley, chile flakes, and a thread of good olive oil.</li>
+  </ol>
+
+  <h2>At a Glance</h2>
+  <div class="recipe-table-wrap">
+  <table class="recipe-table">
+    <tr><td class="setup" colspan="7">Day before: rack over a sheet pan. Cook day: oven at 450°F</td></tr>
+    <tr><td class="ing">1 chicken, about 4 lb</td><td>spatchcock, pat dry</td><td rowspan="6">herbs under skin, season all over, fridge uncovered 24 hr</td><td rowspan="7">rub skin with oil</td><td rowspan="13">roast skin up on cauliflower, 40–50 min, to 150°F breast, 175°F thigh</td><td rowspan="7">rest 10 min</td><td class="t3" rowspan="21">carve, set chicken on puree, top puree with capers, parsley, chile, oil</td></tr>
+    <tr><td class="ing or">1 Tbsp thyme</td><td class="prep ol or">chop</td></tr>
+    <tr><td class="ing or">1 tsp rosemary</td><td class="prep ol or">chop</td></tr>
+    <tr><td class="ing or">4 tsp kosher salt</td><td class="blank ol or"></td></tr>
+    <tr><td class="ing or">1¼ tsp baking powder</td><td class="blank ol or"></td></tr>
+    <tr><td class="ing or">1 tsp black pepper</td><td class="blank ol or"></td></tr>
+    <tr><td class="ing or">1 Tbsp olive oil</td><td class="blank ol or" colspan="2"></td></tr>
+    <tr class="group"><td class="ing or">backbone</td><td rowspan="2">simmer 30–40 min, strain</td><td class="blank or"></td><td rowspan="6">½ cup stock into pan</td><td rowspan="10">skim fat, blend with ¼ cup juices, loosen with stock</td></tr>
+    <tr><td class="ing or">4 cups water</td><td class="blank or"></td></tr>
+    <tr><td class="ing or">1 head cauliflower</td><td class="prep ol or">cut florets, slice core</td><td rowspan="4">toss on sheet pan</td></tr>
+    <tr><td class="ing or">1 head garlic</td><td class="prep ol or">cut top off</td></tr>
+    <tr><td class="ing or">2 Tbsp olive oil</td><td class="blank ol or"></td></tr>
+    <tr><td class="ing or">½ tsp kosher salt</td><td class="blank ol or"></td></tr>
+    <tr><td class="ing or">1 lemon, zest and juice</td><td class="blank ol or" colspan="4"></td></tr>
+    <tr><td class="ing or">1 tsp white wine vinegar</td><td class="blank ol or" colspan="4"></td></tr>
+    <tr><td class="ing or">2 Tbsp Parmesan</td><td class="blank ol or" colspan="4"></td></tr>
+    <tr><td class="ing or">salt, to taste</td><td class="blank ol or" colspan="4"></td></tr>
+    <tr><td class="ing or">1 Tbsp capers</td><td class="prep ol or">chop</td><td class="blank ol or" colspan="4"></td></tr>
+    <tr><td class="ing or">2 Tbsp parsley</td><td class="prep ol or">chop</td><td class="blank ol or" colspan="4"></td></tr>
+    <tr><td class="ing or">pinch chile flakes</td><td class="blank ol or" colspan="5"></td></tr>
+    <tr><td class="ing or">good olive oil</td><td class="blank ol or" colspan="5"></td></tr>
+  </table>
+  </div>
+
+  <h2>Notes</h2>
+  <div class="note">
+    <p>Built at home, 2026-12-05. The baking powder trick is from J. Kenji López-Alt. It raises the pH of the skin so it browns and blisters better. You do not taste it.</p>
+    <p>The overnight salt does two jobs. It draws moisture out, then dissolves into it and soaks back into the meat, so the bird is seasoned through. The cold, dry air of the fridge dries the skin so it crisps fast in the oven.</p>
+    <p>The herbs go under the skin because they burn on the surface at 450°F. Thyme and rosemary come from the garden.</p>
+    <p>The bird covers most of the pan, so the cauliflower steams in the juices instead of browning. That is what you want for a puree. It comes out tender and seasoned by the drippings.</p>
+    <p>Cauliflower holds water. Add the stock last and stop as soon as the puree moves. The capers give salty, briny bursts against the smooth puree. Skip the Parmesan for the brightest version. It adds savory depth, not richness.</p>
+    <p>Short on time: skip the stock and roast the backbone in the pan beside the bird for extra drippings. Use water or store-bought stock in the pan.</p>
+    <p>Other directions: celery root, onion, and garlic make a richer, silkier puree. Roasted red peppers, onion, tomato, and garlic blended with smoked paprika and sherry vinegar make a smoky, sharp sauce closer to romesco.</p>
+  </div>
+
+  <nav><a href="../../">← All recipes</a></nav>
+</body>
+</html>
