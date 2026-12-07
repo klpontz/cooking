@@ -11,3 +11,7 @@ Made as written: spatchcocked, dry-brined 24 hours, roasted at 450°F over cauli
 - One acid only: lemon juice, 1½ Tbsp to start, then to taste. Zest, vinegar, and capers removed.
 - Backbone stock dropped. Use any chicken stock on cook day.
 - Puree heading now starts the cook-day steps. Title changed from "Bright" to "Lemony".
+
+## Follow-up changes
+- Chicken seasoned with salt and pepper only. The herbs were dropped.
+- Added 2 shallots, peeled and halved, to the roast pan. They were blended into the puree.
