@@ -1,0 +1,153 @@
+<!--
+  recipe: Cast-Iron Skillet Yorkshire Pudding
+  date: 2026-12-20
+  serves: 4-6
+  cuisine: other
+  type: weekend, bread
+  course: sides
+  main-ingredient: eggs
+  tags: other, weekend, bread, eggs
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="recipe-tags" content="other, weekend, bread, eggs">
+  <meta name="recipe-cuisine" content="other">
+  <meta name="recipe-type" content="weekend, bread">
+  <meta name="recipe-main-ingredient" content="eggs">
+  <meta name="recipe-course" content="sides">
+  <title>Cast-Iron Skillet Yorkshire Pudding</title>
+  <style>
+    /* Palette from kevinrocci.com/work (yellow-billed magpie).
+       c50–c950: one tinted scale on the hue of the wing blue (#1A5F92),
+       near-white to near-black. Every neutral comes from it. */
+    :root {
+      --c50: #F5FAFE; --c100: #EDF2F7; --c200: #DDE4EA; --c300: #C6CFD7;
+      --c400: #9FABB6; --c500: #768593; --c600: #576878; --c700: #404F5C;
+      --c800: #2B3741; --c900: #192229; --c950: #0E151B;
+      --accent: #1A5F92;  /* wing blue: links */
+      --spark: #F0AD1B;   /* eye ring: one mark on the title rule */
+    }
+    body { font-family: Georgia, serif; max-width: 680px; margin: 40px auto; padding: 0 20px; color: var(--c900); background: var(--c50); line-height: 1.7; }
+    h1 { font-size: 1.8rem; padding-bottom: 8px; margin-bottom: 0.3rem; background: linear-gradient(to right, var(--spark) 0 3rem, var(--c900) 3rem) left bottom / 100% 2px no-repeat; }
+    .meta { font-size: 0.85rem; color: var(--c600); margin-bottom: 2rem; }
+    h2 { font-size: 1.1rem; margin-top: 2rem; color: var(--c700); text-transform: uppercase; letter-spacing: 0.05em; }
+    h3 { font-size: 0.95rem; margin: 1.4rem 0 0.3rem; color: var(--c600); }
+    ul, ol { padding-left: 1.4rem; }
+    li { margin-bottom: 0.4rem; }
+    .note { border-left: 3px solid var(--c200); padding-left: 1rem; margin: 1.5rem 0; font-size: 0.95rem; color: var(--c700); }
+    .keys { background: var(--c100); border-left: 3px solid var(--c900); padding: 0.4rem 1rem 0.5rem; margin: 1.5rem 0 0; }
+    .keys h2 { margin-top: 0.6rem; }
+    .keys p { margin: 0.5rem 0 0; }
+    .keys ul { margin: 0.4rem 0 0.2rem; }
+    a { color: var(--accent); }
+    nav { margin-top: 3rem; font-size: 0.85rem; }
+    nav a { color: var(--c600); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .recipe-table-wrap { overflow-x: auto; margin: 1rem 0 0; }
+    .recipe-table { border-collapse: collapse; border: 2px solid var(--c900); font-size: 0.85rem; line-height: 1.35; width: 100%; }
+    .recipe-table td { border: 1px solid var(--c300); padding: 6px; text-align: center; vertical-align: middle; }
+    .recipe-table td.ing { text-align: left; min-width: 7.5rem; }
+    .recipe-table td.ol { border-left-style: hidden; }
+    .recipe-table td.or { border-right-style: hidden; }
+    .recipe-table td.prep { text-align: left; }
+    .recipe-table td.t3 { background: var(--c200); }
+    .recipe-table td.setup { background: var(--c100); border-bottom: 2px solid var(--c900); }
+    .recipe-table tr.group > td { border-top: 2px solid var(--c900); }
+    /* print:start: paper layout. Screen view is unchanged. */
+    @page {
+      size: letter; margin: 0.6in 0.65in 0.7in;
+      @bottom-left { content: "kevinrocci.com/cooking"; font: 8pt Georgia, serif; color: var(--c600); }
+      @bottom-right { content: "page " counter(page) " of " counter(pages); font: 8pt Georgia, serif; color: var(--c600); }
+    }
+    @media print {
+      body { max-width: none; margin: 0; padding: 0; background: none; color: var(--c950); font-size: 10.5pt; line-height: 1.35; }
+      h1 { font-size: 18pt; margin: 0 0 0.2rem; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .meta { margin-bottom: 0.6rem; }
+      h2 { font-size: 10.5pt; margin: 1rem 0 0.35rem; break-after: avoid; }
+      h3 { font-size: 10pt; margin: 0.6rem 0 0.2rem; break-after: avoid; }
+      ul, ol { margin: 0.25rem 0; }
+      li { margin-bottom: 0.15rem; break-inside: avoid; }
+      body > ul:has(> li:nth-child(7)) { column-count: 2; column-gap: 2rem; }
+      .note { margin: 0.4rem 0; padding-left: 0.8rem; font-size: 9.5pt; }
+      .note p { margin: 0 0 0.4rem; break-inside: avoid; }
+      .keys { padding: 0.2rem 0.8rem 0.3rem; margin: 0.4rem 0 0; break-inside: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .keys h2 { margin-top: 0.3rem; }
+      a { color: inherit; text-decoration: none; }
+      nav { display: none; }
+      .recipe-table-wrap { overflow: visible; break-inside: avoid; }
+      .recipe-table { font-size: 8pt; line-height: 1.2; }
+      .recipe-table td { padding: 2px 5px; }
+      .recipe-table td.t3, .recipe-table td.setup { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+    /* print:end */
+  </style>
+</head>
+<body>
+  <h1>Cast-Iron Skillet Yorkshire Pudding</h1>
+  <p class="meta">2026-12-20 &middot; Serves 4-6</p>
+
+  <div class="keys">
+    <h2>Before You Start</h2>
+    <p>Equal volumes of egg, flour, and liquid, rested cold, then poured into smoking-hot fat in a cast-iron pan that holds its heat. A high-heat puff followed by a lower-heat finish sets the inside so it does not collapse.</p>
+    <ul>
+      <li><strong>Make the batter 1 to 3 days ahead.</strong> Overnight is the minimum.</li>
+      <li><strong>Measure the eggs by volume.</strong> The 1:1:1 ratio only works if the eggs fill the cup.</li>
+      <li><strong>Heat the fat until it just smokes.</strong> Warm fat gives a flat, greasy pudding.</li>
+      <li><strong>Keep the oven door shut for the first 20 minutes.</strong> If you open it, the pudding falls.</li>
+    </ul>
+  </div>
+
+  <h2>Ingredients</h2>
+  <ul>
+    <li>1 cup (240 ml) beaten eggs, about 4 to 5 large</li>
+    <li>1 cup (240 ml) all-purpose flour, about 130 g</li>
+    <li>¾ cup (180 ml) whole milk</li>
+    <li>¼ cup (60 ml) water</li>
+    <li>1 tsp kosher salt</li>
+    <li>Black pepper, a few grinds</li>
+    <li>2 Tbsp beef drippings, melted, for the batter</li>
+    <li>3 Tbsp beef drippings or lard, for the pan</li>
+  </ul>
+
+  <h2>Method</h2>
+  <ol>
+    <li>1 to 3 days ahead, crack the eggs into a measuring cup until they reach 1 cup, then beat them. Whisk the eggs, flour, milk, water, salt, pepper, and melted drippings until smooth. Pour into a quart container, cover, and refrigerate.</li>
+    <li>On bake day, set a rack in the lower-middle of the oven. Put the 12-inch skillet on it with the 3 Tbsp pan drippings. Heat the oven to 450°F, then leave the skillet in 10 minutes past preheat. The fat should shimmer and just start to smoke.</li>
+    <li>Whisk the cold batter briefly, because it settles.</li>
+    <li>Pull the rack out. Pour all the batter into the center of the fat at once and close the door fast.</li>
+    <li>Bake at 450°F for 20 minutes, until puffed high and deep brown. Do not open the door.</li>
+    <li>Lower the oven to 350°F and bake 10 to 15 minutes more to set the inside.</li>
+    <li>Serve right away. Cut into wedges at the table.</li>
+  </ol>
+
+  <h2>At a Glance</h2>
+  <div class="recipe-table-wrap">
+  <table class="recipe-table">
+    <tr><td class="setup" colspan="6">Rack in lower-middle of oven</td></tr>
+    <tr><td class="ing">1 cup eggs</td><td>beat</td><td rowspan="7">whisk smooth</td><td rowspan="7">cover, chill 1–3 days</td><td rowspan="8">pour into hot fat, bake 20 min at 450°F, then 10–15 min at 350°F</td><td class="t3" rowspan="8">cut into wedges, serve</td></tr>
+    <tr><td class="ing or">1 cup flour</td><td class="blank ol or"></td></tr>
+    <tr><td class="ing or">¾ cup milk</td><td class="blank ol or"></td></tr>
+    <tr><td class="ing or">¼ cup water</td><td class="blank ol or"></td></tr>
+    <tr><td class="ing or">1 tsp kosher salt</td><td class="blank ol or"></td></tr>
+    <tr><td class="ing or">black pepper</td><td class="blank ol or"></td></tr>
+    <tr><td class="ing">2 Tbsp drippings</td><td>melt</td></tr>
+    <tr><td class="ing">3 Tbsp drippings</td><td colspan="3">heat in skillet at 450°F, 10 min past preheat</td></tr>
+  </table>
+  </div>
+
+  <h2>Notes</h2>
+  <div class="note">
+    <p>This draws on three sources. Glen and Friends' 1748 recipe gives the 1:1:1 volume ratio, the long rest, and the high-then-low bake. An underset interior is what makes a pudding collapse. Kenji López-Alt's Food Lab tests support resting up to 3 days and swapping some milk for water, which turns to steam faster. Alton Brown's 12-inch skillet version adds drippings to the batter for beefier flavor.</p>
+    <p>Alton skips the rest and bakes at 400°F for 30 minutes. That works, but the puff is shorter.</p>
+    <p>For a 10.25-inch skillet, use three-quarters of everything (¾ cup of each base).</p>
+    <p>Make it with a roast: bake it while the roast rests, and spoon the fat off the roasting pan for the skillet.</p>
+    <p>Fat choice matters for flavor. Beef drippings are best and lard is next. Oil works but tastes flat.</p>
+    <p>If it comes out pale or soft, the fat was not hot enough or the door opened early. A soft center under gravy is normal.</p>
+  </div>
+
+  <nav><a href="../../">← All recipes</a></nav>
+</body>
+</html>
