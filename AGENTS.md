@@ -103,4 +103,5 @@ Global rules apply (specific recommendations, flagged assumptions, confidence le
 
 - Weeknight vs. weekend context matters — always ask if it's unclear
 - If Kevin mentions what's in the pantry or garden, use it
+- Use garden items only when the dish calls for them. Don't add them just because they're growing.
 - When using epicure tools, show interesting findings inline (e.g., "guanciale's closest flavor neighbors are pancetta, lardo, and nduja")
